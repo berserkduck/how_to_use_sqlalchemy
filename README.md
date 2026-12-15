@@ -48,6 +48,9 @@ pdm run python .\leetcode\175_combine_two_tables.py
 | [196. 删除重复的电子邮件](https://leetcode.cn/problems/delete-duplicate-emails/description/)                   | 自连接、delete、子查询                          |
 | [197. 上升的温度](https://leetcode.cn/problems/rising-temperature/description/)                                | 自连接、func.date()、日期处理                   |
 | [595. 大的国家](https://leetcode.cn/problems/big-countries/description/)                                        | or                                               |
+| [262. 行程和用户](https://leetcode.cn/problems/trips-and-users/description/)                                    | 多表连接、case when、分组、round                 |
+| [511. 游戏玩法分析 I](https://leetcode.cn/problems/game-play-analysis-i/description/)                           | 分组、min                                        |
+| [550. 游戏玩法分析 IV](https://leetcode.cn/problems/game-play-analysis-iv/description/)                         | 分组、子查询、左外连接、round                    |
 
 ## 参考资料
 
